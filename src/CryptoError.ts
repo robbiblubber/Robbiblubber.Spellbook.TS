@@ -1,0 +1,9 @@
+/** This error is thrown when data cannot be decrypted, because it is invalid, has been modified, or the key is wrong. */
+export class CryptoError extends Error
+{
+	//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+	// [override] Error                                                                                                 //
+	//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+	public override readonly name: string = "CryptoError";
+}
